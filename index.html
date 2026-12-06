@@ -830,7 +830,7 @@ html .destination-card:not(.featured-route){background:var(--lg-panel);border-co
 #appearance-panel{position:fixed;inset:auto 0 0;width:100%;max-width:100%;max-height:85dvh;margin:0;border-radius:24px 24px 0 0}.appearance-content{padding:16px max(20px,env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
 html{scroll-padding-top:88px}
 }
-</style></head>
+</style><style>.program-guide,.profile-review{border:1px solid var(--lg-edge);border-radius:14px;padding:14px 16px;background:var(--lg-panel);color:var(--lg-ink)}.program-guide{margin:0 0 18px}.program-guide summary{cursor:pointer;padding:8px 0;font-weight:700}.program-guide section{border-top:1px solid var(--lg-edge);margin-top:12px}.program-guide p,.program-guide li,.profile-review li{font-size:14px;line-height:1.55}.program-guide a{display:inline-block;padding:10px 0;text-decoration:underline}.profile-review b{font-size:13px}.profile-review ul{padding-left:20px;margin:4px 0 10px}.profile-review div:last-child ul{margin-bottom:0}</style><style>.match-questions{display:grid;gap:.5rem;margin-bottom:1.3rem}.match-questions[hidden],#target-wrap[hidden]{display:none}.match-questions label{display:block;font-weight:700;margin:.4rem 0}.match-questions select{width:100%;min-height:46px;font:inherit}.fitdetail .match-line{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.45rem 0}.match-line b{white-space:nowrap}</style><style>.select-chip[hidden]{display:none!important}</style></head>
 <body>
   <header class="topbar"><div class="winter-wire" aria-hidden="true"><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i><i style="--bulb:#1ebf9f"></i><i style="--bulb:#e56caa"></i><i style="--bulb:#efbc72"></i><i style="--bulb:#66cfee"></i><i style="--bulb:#34e3de"></i></div>
     <div class="wrap">
@@ -877,6 +877,7 @@ html{scroll-padding-top:88px}
     </section>
     <section class="planner-section" id="planner" aria-labelledby="planner-title">
       <div class="wrap"><div class="section-heading"><div class="section-kicker">Kişisel rota planlayıcısı</div><h2 id="planner-title">Hedefini seç, adım adım ilerle.</h2><p class="lead">Her ekranda tek soruyu yanıtla. Sonuçlarda ülkelere özel yasal başvuru yollarını ve resmî kaynaklarını incele. Bu bir vize uygunluk kararı değildir.</p></div>
+        <details class="program-guide"><summary>Work and Study, Work and Holiday ve Green Card yollarını incele</summary><div id="program-guides"></div></details>
         <div class="planner-box">
           <div class="planner-head"><div><div class="small">Make it in Europe / Adım adım profil</div></div><div class="demo-pick"><span style="font-size:10px;color:#92b1b9;font-weight:800;margin-right:3px">HIZLI DEMO:</span><button type="button" class="preset" data-preset="student">🎓 Öğrenci</button><button type="button" class="preset" data-preset="worker">💻 Yazılımcı</button><button type="button" class="preset" data-preset="training">🔧 Ausbildung</button><button type="button" class="preset" data-preset="holiday">🌴 Tatil</button></div></div>
           <div class="progress-track" id="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
@@ -887,11 +888,11 @@ html{scroll-padding-top:88px}
                 <div class="form-top"><div><div class="section-kicker">Adım 1 · Senin hikâyen</div><h4>Önce seni tanıyalım.</h4><p>Doğum yılını ve eğitimini belirle. Kimlik bilgisi veya hesap istemiyoruz.</p></div><span class="counter">01 / 03</span></div>
                 <div class="profile-grid">
                   <div class="field input-card"><span class="label">Doğum yılın</span><div class="ios-frame"><div class="ios-picker" id="year-picker" role="listbox" aria-label="Doğum yılı" tabindex="0"></div></div><input type="hidden" id="birth-year"><p class="field-hint" id="year-hint"></p></div>
-                  <div class="field input-card"><div class="input-heading"><span class="label" id="degree-label">Eğitim durumun</span><span class="small-note">Birini seç</span></div><div class="selector-grid" id="degree-choices" role="radiogroup" aria-labelledby="degree-label"></div><input type="hidden" id="degree" value="Önlisans"/><span class="field-hint">Öğrenciysen de başvurulabilecek yolları araştırabilirsin.</span></div>
+                  <div class="field input-card"><div class="input-heading"><span class="label" id="degree-label">Eğitim durumun</span><span class="small-note">Birini seç</span></div><div class="selector-grid" id="degree-choices" role="radiogroup" aria-labelledby="degree-label"></div><input type="hidden" id="degree" value=""/><span class="field-hint">Bu yıl ulaşacağın yaşa ve olağan eğitim akışına göre seçenekler gösterilir. Yüksek lisans ve doktora, programa başlamış kişileri de kapsar.</span></div>
                 </div>
                 <div class="profile-grid">
                   <div class="field input-card"><label class="label" id="major-label" for="major-search">Bölüm ara</label><input class="profile-control" id="major-search" type="search" placeholder="Örn. bilgisayar" autocomplete="off"><p id="major-count" class="field-hint" aria-live="polite"></p><div class="ios-frame"><div class="ios-picker" id="major-picker" role="listbox" aria-label="Eğitim bölümü" tabindex="0"></div></div><button class="list-action" type="button" id="write-major">Bölümümü kendim yazacağım</button><div class="expand-input" id="custom-major-box"><label class="label" for="custom-major">Diplomandaki bölüm adı</label><input class="profile-control" id="custom-major" maxlength="80" placeholder="Bölüm adını yaz"></div><input type="hidden" id="major"><p id="major-summary" aria-live="polite"></p></div>
-                  <div class="field input-card"><div class="input-heading"><span class="label" id="experience-label">İş deneyimi</span><span class="small-note">Birini seç</span></div><div class="selector-grid" id="experience-choices" role="radiogroup" aria-labelledby="experience-label"></div><input type="hidden" id="experience" value="Henüz yok"/><span class="field-hint">Staj ve iş deneyimini doğru belirt; her ülkenin koşulu farklıdır.</span></div>
+                  <div class="field input-card"><div class="input-heading"><span class="label" id="experience-label">İş deneyimi</span><span class="small-note">Birini seç</span></div><div class="selector-grid" id="experience-choices" role="radiogroup" aria-labelledby="experience-label"></div><input type="hidden" id="experience" value=""/><span class="field-hint">16 yaşından itibaren edindiğin deneyimi seç. Kısa veya devam eden staj için “Staj / part-time” seçeneğini kullanabilirsin.</span></div>
                 </div>
               </div>
               <div class="form-step" data-step="1">
@@ -929,7 +930,7 @@ html{scroll-padding-top:88px}
                 <div class="form-top"><div><div class="section-kicker">Adım 3 · Dil ve öncelikler</div><h4>Sana önemli gelenleri seç.</h4><p>İngilizce ve bildiğin diğer dilleri belirle. Ardından istediğin kadar yaşam tercihi seç.</p></div><span class="counter">03 / 03</span></div>
                 <div class="input-card" style="margin-bottom:16px"><div class="input-heading"><span class="label" id="english-label">İngilizce seviyen</span><span class="small-note">CEFR ölçeği</span></div><div class="lang-meter" id="english-choices" role="radiogroup" aria-labelledby="english-label"></div><input type="hidden" id="english" value="A1"/><div class="lang-descriptor"><span>Bilmiyorum</span><span>Başlangıç</span><span>İleri düzey</span></div></div>
                 <div class="input-card" style="margin-bottom:16px"><div class="input-heading"><span class="label" id="other-languages-label">Bildiğin diğer yabancı diller</span><span class="small-note">Birden fazla seçebilirsin</span></div><span class="field-hint">Bir dile dokunduğunda seviye seçimi hemen aşağıda açılır.</span><div id="language-picks" class="language-picks" role="group" aria-labelledby="other-languages-label"></div><div id="language-level-list" class="language-level-list" aria-live="polite"></div></div>
-                <div class="input-card"><div class="input-heading"><span class="label" id="priority-label">Araştırmada senin için önemli olan</span><span class="priority-count" id="priority-count">0 tercih seçildi</span></div><span class="field-hint">İstediğin kadar tercih seç. Zıt seçeneklerden birini işaretlersen diğeri otomatik kaldırılır. Şehirler ve bölgeler ülkelerin içinde farklılık gösterebilir.</span><div class="priority-selected" id="priority-selected" aria-live="polite"></div><section class="rankbox"><h4>Benim öncelik sıram</h4><p>Bir özellik seçtiğinde grubu burada görünür. En önemli grubu üste taşı.</p><label><input type="checkbox" id="equal-rank"> Seçtiğim gruplar eşit önemde</label><div id="rank-list"></div><label id="citizen-control">Rota karşılaştırmasında vatandaşlık hedefim <select id="citizen-weight"><option value="0">Puanı etkilemesin</option><option value=".2">Önemli · %20</option><option value=".4">Öncelikli · %40</option><option value="1">Tek hedefim · %100</option></select></label></section><div id="priority-choices" class="priority-group-stack" role="group" aria-labelledby="priority-label"></div><div class="priority-context">🌍 Öneriler ülke düzeyinde ön fikir verir. İklim, yağış, yaşam temposu ve sosyal ortam aynı ülkenin farklı şehirlerinde değişebilir. Kesin karar için hedef şehri ayrıca araştır.</div><div class="priority-footer"><span class="field-hint" id="priority-conflict-notice" aria-live="polite">Seçim sınırı yok. Zıt tercihler otomatik değiştirilir.</span><button type="button" class="priority-clear" id="priority-reset">Seçimleri temizle</button></div></div>
+                <div class="input-card"><div class="match-questions" id="match-questions"><label for="match-region">Hangi bölgeyi öncelikle araştırmak istersin?</label><select id="match-region"><option value="">Tüm bölgeleri değerlendir</option></select><div id="target-wrap" hidden><label for="target-language">Hangi dili öğrenmek istiyorsun?</label><select id="target-language"><option value="">Henüz karar vermedim</option></select></div></div><div class="input-heading"><span class="label" id="priority-label">Araştırmada senin için önemli olan</span><span class="priority-count" id="priority-count">0 tercih seçildi</span></div><span class="field-hint">İstediğin kadar tercih seç. Zıt seçeneklerden birini işaretlersen diğeri otomatik kaldırılır. Şehirler ve bölgeler ülkelerin içinde farklılık gösterebilir.</span><div class="priority-selected" id="priority-selected" aria-live="polite"></div><section class="rankbox"><h4>Benim öncelik sıram</h4><p>Bir özellik seçtiğinde grubu burada görünür. En önemli grubu üste taşı.</p><label><input type="checkbox" id="equal-rank"> Seçtiğim gruplar eşit önemde</label><div id="rank-list"></div><label id="citizen-control">Rota karşılaştırmasında vatandaşlık hedefim <select id="citizen-weight"><option value="0">Puanı etkilemesin</option><option value=".2">Önemli · %20</option><option value=".4">Öncelikli · %40</option><option value="1">Tek hedefim · %100</option></select></label></section><div id="priority-choices" class="priority-group-stack" role="group" aria-labelledby="priority-label"></div><div class="priority-context">🌍 Öneriler ülke düzeyinde ön fikir verir. İklim, yağış, yaşam temposu ve sosyal ortam aynı ülkenin farklı şehirlerinde değişebilir. Kesin karar için hedef şehri ayrıca araştır.</div><div class="priority-footer"><span class="field-hint" id="priority-conflict-notice" aria-live="polite">Seçim sınırı yok. Zıt tercihler otomatik değiştirilir.</span><button type="button" class="priority-clear" id="priority-reset">Seçimleri temizle</button></div></div>
                 <div class="notice">🔐 Bu demo bilgilerini yalnızca tarayıcında işler. Hesap açılmaz, bilgiler sunucuya gönderilmez. Sonuçlar hukuki uygunluk veya vize onayı değildir.</div>
               </div>
               <div class="form-actions"><button type="button" class="btn btn-outline hidden" id="back-btn">← Geri</button><span id="back-spacer"></span><button type="button" class="btn btn-dark" id="next-btn">Devam et →</button><button type="submit" class="btn btn-primary hidden" id="finish-btn">Yol haritamı göster ↗</button></div>
@@ -1164,8 +1165,8 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       const officialPortals={
         DE:'https://www.make-it-in-germany.com/en/',IE:'https://www.irishimmigration.ie/',AU:'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder',CA:'https://www.canada.ca/en/immigration-refugees-citizenship.html',GB:'https://www.gov.uk/browse/visas-immigration',US:'https://travel.state.gov/content/travel/en/us-visas.html',NZ:'https://www.immigration.govt.nz/',NL:'https://ind.nl/en',AT:'https://www.migration.gv.at/en/',CH:'https://www.sem.admin.ch/sem/en/home.html',NO:'https://www.udi.no/en/',SE:'https://www.migrationsverket.se/en.html',DK:'https://www.nyidanmark.dk/en-GB',FI:'https://migri.fi/en/home',FR:'https://france-visas.gouv.fr/en/',BE:'https://dofi.ibz.be/en',PL:'https://www.gov.pl/web/udsc-en',CZ:'https://frs.gov.cz/en/',ES:'https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal_en',PT:'https://www.gov.pt/guias/migrantes-trabalhar-e-criar-um-negocio-em-portugal',IT:EU,GR:EU,JP:'https://www.mofa.go.jp/j_info/visit/visa/index.html',KR:'https://www.visa.go.kr/',SG:'https://www.ica.gov.sg/',AE:'https://u.ae/en/information-and-services/visa-and-emirates-id',QA:'https://portal.moi.gov.qa/',MT:'https://identita.gov.mt/working-residing-in-malta/',HU:EU,SI:EU,HR:EU,RO:EU,BG:'https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-bulgaria_en'};
       Object.assign(officialPortals,{"IS": "https://island.is/en/get-a-visa/where-to-apply-schengen", "ME": "https://www.gov.me/en", "AL": "https://e-albania.al", "BA": "https://sps.gov.ba", "RS": "https://welcometoserbia.gov.rs", "MK": "https://mfa.gov.mk", "XK": "https://mpb.rks-gov.net", "CY": "https://www.gov.cy", "GE": "https://geoconsul.gov.ge", "AZ": "https://migration.gov.az", "UZ": "https://www.e-visa.gov.uz", "KZ": "https://egov.kz", "TH": "https://thaievisa.go.th", "MY": "https://www.imi.gov.my/index.php/en/home/", "ID": "https://www.imigrasi.go.id", "VN": "https://evisa.gov.vn", "PH": "https://immigration.gov.ph", "IN": "https://www.indianvisaonline.gov.in", "LK": "https://immigration.gov.lk", "NP": "https://immigration.gov.np/visa-information", "JO": "https://www.moi.gov.jo/EN/Pages/E_Applications_for_Visa_and_Residence_Permits", "OM": "https://evisa.rop.gov.om", "CN": "https://en.nia.gov.cn", "EG": "https://visa2egypt.gov.eg", "MA": "https://www.acces-maroc.ma", "TN": "https://services.gov.tn/affaires-etrangeres/", "ZA": "https://www.dha.gov.za", "KE": "https://immigration.go.ke", "TZ": "https://immigration.go.tz", "MX": "https://www.gob.mx/inm", "BR": "https://gov.br/mj", "AR": "https://argentina.gob.ar/migraciones", "CL": "https://serviciomigraciones.cl", "PE": "https://www.gob.pe/migraciones", "CR": "https://www.migracion.go.cr", "DO": "https://migracion.gob.do", "FJ": "https://www.immigration.gov.fj/visa-application", "MV": "https://immigration.gov.mv", "MU": "https://passport.govmu.org/passport/", "SC": "https://mfa.gov.sc/travelling-to-seychelles/", "IT": "https://vistoperitalia.esteri.it", "GR": "https://www.mfa.gr/turkey/tr/visas.html?mission=ank", "ES": "https://inclusion.gob.es", "HU": "https://oif.gov.hu", "SI": "https://www.gov.si/en/topics/entry-and-residence/", "HR": "https://mup.gov.hr", "RO": "https://igi.mai.gov.ro/en/residence-permit/", "NZ": "https://www.immigration.govt.nz", "CZ": "https://ipc.gov.cz/en/"});
-      const langInCountries={Almanca:['DE','AT','CH'],Felemenkçe:['NL','BE'],Fransızca:['FR','BE','CA','CH'],İspanyolca:['ES','MX','AR','CL','PE'],İtalyanca:['IT','CH'],Portekizce:['PT','BR'],Norveççe:['NO'],İsveççe:['SE'],Danca:['DK'],Fince:['FI'],'Lehçe (Polonyaca)':['PL'],Romence:['RO'],Japonca:['JP'],Korece:['KR'],Çince:['CN','SG']};
-      const anglo=['GB','IE','CA','AU','NZ','US'];
+      const langInCountries={Almanca:['DE','AT','CH'],Felemenkçe:['NL','BE'],Fransızca:['FR','BE','CA','CH'],İspanyolca:['ES','MX','AR','CL','PE'],İtalyanca:['IT','CH'],Portekizce:['PT','BR'],Norveççe:['NO'],İsveççe:['SE'],Danca:['DK'],Fince:['FI'],'Lehçe (Polonyaca)':['PL'],Romence:['RO','MD'],Rusça:['RU','BY'],Arapça:['AE','EG','MA','TN','QA','SA','JO'],Yunanca:['GR','CY'],Japonca:['JP'],Korece:['KR'],Çince:['CN','SG']};
+      const anglo=['GB','IE','CA','AU','NZ','US','MT','SG'];
       // Make it in Europe v4 — editoryal araştırma motoru. Puanlar vize uygunluğu veya başarı yüzdesi DEĞİLDİR.
       const path = (title,summary,checks,url,tag='Araştırılabilecek yol') => ({title,summary,checks,url,tag});
       const PATHS = {
@@ -1249,9 +1250,6 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       };
       function sectorOf(major){const m=major.toLocaleLowerCase('tr');if(/hemşire|ebe|tıp|diş|eczac|fizyoterap|sağlık/.test(m))return 'health';if(/bilgisayar|yazılım|bilişim|elektrik-elektronik|grafik tasarım/.test(m))return 'tech';if(/makine|otomotiv|elektrik tesis|inşaat|mühendis|lojistik/.test(m))return 'trades';if(/turizm|aşçı|gastronomi|otel/.test(m))return 'hospitality';if(/öğretmen|psikolog/.test(m))return 'education';return 'general';}
       const SECTOR_LABELS={health:'Sağlık',tech:'Yazılım ve bilişim',trades:'Teknik meslekler',hospitality:'Turizm ve hizmet',education:'Eğitim ve sosyal alanlar',general:'Genel meslekler'};
-      const EXPLORATION_COUNTRIES={
-        DE:['work','study','training','language','business','family'],IE:['work','study','language','family'],CA:['work','study','family','business'],AU:['work','study','training','family'],GB:['work','study','language','family','business'],NL:['work','study','business','family'],AT:['work','study','training','business'],FR:['work','study','language'],US:['work','study','family'],NZ:['work','study'],SE:['work','study'],PL:['work','study'],JP:['work','study']
-      };
       const degreeRank = value => /Doktora/.test(value)?5:/Yüksek lisans/.test(value)?4:/^Lisans$/.test(value)?3:/Önlisans$/.test(value)?2:/Lise mezunu/.test(value)?1:0;
       const experienceRank = value => ({'Henüz yok':0,'Staj / part-time':1,'1 yıldan az':1,'1–3 yıl':2,'3–5 yıl':3,'5 yıl ve üzeri':4}[value]??0);
       const levelRank = value => CEFR.indexOf(value||'A0');
@@ -1315,9 +1313,9 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         },
         IE:{
           language:[
-            guide('İngilizce dil okulu + Stamp 2','Dil + sınırlı çalışma','İrlanda’daki uygun tam zamanlı İngilizce kursu için öğrenci izni.',
-              ['Kurs ILEP uygunluk listesinde olmalı; tam zamanlı en az 25 hafta ve haftada en az 15 saat ders','Dil okulu izni en fazla 8 ay, toplam en fazla 3 kurs / 24 ay','En az %85 devam zorunluluğu ve kurs sonunda tanınan sınav','Kurs kabulü, finansal kaynak, sigorta, kayıt ve göçmenlik koşulları','Stamp 2 ile dönem içinde haftada 20 saat; haziran–eylül ve 15 Aralık–15 Ocak arasında 40 saat çalışma'],
-              ['ILEP üzerindeki kursları ve ücretleri kontrol et','Kurs kabulü, finansal kanıt ve vize/kayıt işlemlerini tamamla','Yasal çalışma kayıtlarını ve aynı işverende çalışmayı belgelemeyi sürdür'],
+            guide('Work and Study · İngilizce dil okulu + Stamp 2','Dil + sınırlı çalışma','İrlanda’daki uygun tam zamanlı İngilizce kursu için öğrenci izni.',
+              ['Seçtiğin programın öğrenci iznine uygunluğunu güncel resmî program listesinden kontrol et','Dil okulu izni en fazla 8 ay, toplam en fazla 3 kurs / 24 ay','En az %85 devam zorunluluğu ve kurs sonunda tanınan sınav','Kurs kabulü, finansal kaynak, sigorta, kayıt ve göçmenlik koşulları','Stamp 2 ile dönem içinde haftada 20 saat; haziran–eylül ve 15 Aralık–15 Ocak arasında 40 saat çalışma'],
+              ['Öğrenci iznine uygun kursları ve ücretleri karşılaştır','Kurs kabulü, finansal kanıt ve vize/kayıt işlemlerini tamamla','Yasal çalışma kayıtlarını ve aynı işverende çalışmayı belgelemeyi sürdür'],
               'https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/','“3 kez uzatma” toplam üç 8 aylık kurs anlamına gelir: ilk kurs + en fazla iki yeni kurs; dil okuluyla sınırsız uzatma yoktur.','Stamp 2 sınırlarına uyularak çalışma mümkün olabilir.'),
             guide('Türk vatandaşları için Ankara Anlaşması başvurusu','Özel Türk vatandaşlığı yolu','İrlanda’daki Türk vatandaşlarına özel düzenlemede yasal istihdam geçmişiyle çalışma izni durumu değişebilir.',
               ['Türk vatandaşı olmak ve İrlanda’da hukuka uygun çalışmış olmak','Aynı işverende en az 1 yıl yasal istihdam ve işin devam ediyor olması','Başvuruda işveren yazısı ve gelir kayıtları gibi destekleyici belgeler','1 yılda onaylanırsa işverene bağlı Stamp 1; 3 yılda koşulları sağlayanlara Stamp 4 yolu','İzin otomatik verilmez; başvurunun ve resmî kararın alınması gerekir'],
@@ -1336,7 +1334,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
               ['En az bir yıl aynı işveren yanında yasal çalışma ve işin sürmesi','Resmî başvuru, işveren mektubu ve gelir dökümleri','1 yıl sonunda şartlar sağlanırsa işverene bağlı Stamp 1 izni','3 yıl ilgili istihdam koşullarını sağlayanlar için Stamp 4 izni'],
               ['Çalışma statünü ve Revenue belgelerini sakla','Bir yıl koşulu için Irish Immigration yolunu incele','Onay almadan işveren değiştirme veya izin hakkı varsayma'],
               'https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/turkish-association-agreement/','Her çalışma otomatik oturum hakkı yaratmaz; resmî karar gerekir.')],
-          study:[guide('Yükseköğretim + öğrenci izni','Üniversite','Uygun İrlanda yükseköğretim programına kabul üzerinden eğitim izni.',
+          study:[guide('Work and Study · Yükseköğretim + öğrenci izni','Üniversite','Uygun İrlanda yükseköğretim programına kabul üzerinden eğitim izni.',
               ['Uygun kuruma ve programa kabul','Finansal kaynak, eğitim ücretleri, sağlık sigortası','İlgili Stamp 2 koşulları ve öğrenci kayıt yükümlülüğü','Mezuniyet sonrası Stamp 1G ayrı koşullara bağlıdır'],
               ['Üniversite programının ve kabul koşullarının uygunluğunu bul','Gerekli kabul ve finansman belgelerini hazırla','Öğrenci izni ve olası mezuniyet sonrası yolları ayrı araştır'],
               'https://www.irishimmigration.ie/coming-to-study-in-ireland/','Dil okulunu bitirmek tek başına Stamp 1G hakkı vermez.')]
@@ -1344,7 +1342,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         AU:{
           work:[
             guide('Work and Holiday (subclass 462)','Seyahat + geçici çalışma','Türk pasaportu sahiplerinin de başvurabildiği yaş ve kota koşullu tatil/çalışma izni.',
-              ['Başvuru tarihinde 18–30 yaş (dahil)','Türkiye için yetkili makam destek mektubu istenebilir','2026–27 dönemi Türkiye kotası resmî tabloda 100; başvuru alımı her an değişebilir','İlk dönem için genelde yaklaşık 5.000 AUD geçim parası ve çıkış bileti/parasının kanıtı','İlgili eğitim, dil, sağlık ve karakter şartlarının tamamını kontrol et'],
+              ['Başvuru tarihinde 18–30 yaş (dahil)','Türkiye için yetkili makam destek mektubu istenebilir','Türkiye için o dönemin kontenjanını ve alım durumunu Home Affairs tablosundan kontrol et','İlk dönem için genelde yaklaşık 5.000 AUD geçim parası ve çıkış bileti/parasının kanıtı','İlgili eğitim, dil, sağlık ve karakter şartlarının tamamını kontrol et'],
               ['Türk pasaportu ve başvuru yaşı kriterini kontrol et','Resmî kotanın açık olup olmadığını kontrol et','Destek mektubu, para ve diğer belgelerle subclass 462 başvurusunu yap'],
               'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462','12 aylık geçici tatil/çalışma yoludur; doğrudan kalıcı oturum veya vatandaşlık sağlamaz.'),
             guide('İşveren sponsorlu çalışma','Çalışma','Uygun Avustralyalı işverenle meslek, dil, deneyim ve sponsor koşullarına dayalı çalışma.',
@@ -1359,7 +1357,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
               ['Uygun okuldan Confirmation of Enrolment (CoE)','Overseas Student Health Cover (OSHC)','Finansman ve gerçek öğrenci değerlendirmesi','Dersler sürerken genellikle iki haftada en fazla 48 saat çalışma','Kurs süresi ve diğer vize şartlarının doğrulanması'],
               ['CRICOS uygunluğunu ve eğitim ücretlerini incele','CoE, OSHC, finansman ve dil/kabul belgelerini hazırla','Subclass 500 gerekliliklerini ve çalışma sınırlamasını doğrula'],
               'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500','Dil okulu sonrası kalış/çalışma hakkı otomatik oluşmaz.')],
-          language:[guide('Dil okulu / Student visa 500','Dil eğitimi','Uygun yoğun İngilizce kursu, öğrenci vizesi koşullarını karşılıyorsa incelenebilir.',
+          language:[guide('Work and Study · Dil okulu / Student visa 500','Dil eğitimi','Uygun yoğun İngilizce kursu, öğrenci vizesi koşullarını karşılıyorsa incelenebilir.',
               ['Uygun eğitim kurumu ve CoE','OSHC sağlık sigortası','Eğitim ve yaşam giderlerini karşılayacak kaynak','Genuine Student değerlendirmesi ve vize koşulları','Ders döneminde genelde iki haftada 48 saat çalışma sınırı'],
               ['Okul ve kursun uygunluğunu doğrula','CoE ve mali belgeleri hazırla','Student visa 500 koşullarını kontrol et'],
               'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500','İrlanda ile vize şansı / vatandaşlık kolaylığı açısından kesin sıralama oluşturulmamıştır. Avustralya’nın farklı izin prosedürleri ve yüksek maliyetleri olabilir.')],
@@ -1533,8 +1531,26 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
               'https://www.sem.admin.ch/sem/en/home/themen/arbeit/nicht-eu_efta-angehoerige.html','İsviçre, Almanya’nın eğitim ve çalışma programlarıyla aynı kuralları kullanmaz.')]
         }
       };
+      DETAILED_ROUTES.US.relocation=[
+        guide('Green Card · Aile veya istihdam temelli kalıcı oturum','Kalıcı oturum','ABD’de kalıcı oturum için birden fazla kategori bulunur. Kişisel durumuna uyan kategoriden başla.',
+          ['Aile bağı veya istihdam kategorisinin koşulları','Seçilen kategoride gerekiyorsa dilekçe, sponsor ve destekleyici belgeler'],
+          ['USCIS kategori listesinden durumuna uygun başlığı seç','Kategoriye göre dilekçe, vize bulunabilirliği ve başvuru yerini araştır'],
+          'https://www.uscis.gov/green-card/eligibility-categories'),
+        guide('Green Card çekilişi · Diversity Visa (DV)','Göçmen vizesi','Diversity Visa, yıllık talimatları ve ayrı bir seçim süreci olan göçmen vizesi yoludur.',
+          ['İlgili yılın doğum ülkesi esaslarını ve istisnalarını kontrol et','Ana başvuran için eğitim veya nitelikli iş deneyimi şartlarını kontrol et'],
+          ['Resmî dönem talimatlarını, kayıt tarihlerini ve fotoğraf şartlarını oku','Başvuru yaparsan onay numaranı sakla; seçilirsen sıradaki vize ve görüşme adımlarını takip et'],
+          'https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html','Seçilmek vize garantisi vermez. Güncel kayıt ve işlem durumunu resmî duyurudan kontrol et.')
+      ];
+      const programGuideGroups=[
+        ['Work and Study', [['İrlanda',DETAILED_ROUTES.IE.language[0]],['Avustralya',DETAILED_ROUTES.AU.study[0]]]],
+        ['Work and Holiday',[['Avustralya',DETAILED_ROUTES.AU.work[0]]]],
+        ['Green Card',DETAILED_ROUTES.US.relocation.map(r=>['ABD',r])]
+      ];
+      $('program-guides').innerHTML=programGuideGroups.map(([title,entries])=>`<section><h3>${title}</h3>${entries.map(([place,r])=>`<details><summary>${place} · ${escapeHTML(r.title)}</summary><p>${escapeHTML(r.summary)}</p><ul>${r.requirements.map(t=>'<li>'+escapeHTML(t)+'</li>').join('')}</ul><p>${escapeHTML(r.note||'')}</p><a href="${escapeHTML(r.url)}" target="_blank" rel="noopener noreferrer">Resmî koşulları aç ↗</a></details>`).join('')}</section>`).join('');
       function routeCatalog(country,p){
         const goal=p.goal, guidebook=DETAILED_ROUTES[country.code];
+        if(country.code==='US'&&goal==='family')return [...routeCatalogLegacy(country,p),DETAILED_ROUTES.US.relocation[0]];
+        if(country.code==='US'&&goal==='work')return [...guidebook.work,guidebook.relocation[0]];
         if(goal==='tourism'||goal==='visit'||goal==='family')return routeCatalogLegacy(country,p);
         if(!guidebook)return routeCatalogLegacy(country,p);
         if(goal==='relocation'){
@@ -1581,7 +1597,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         const parts=[];const sector=sectorOf(p.major);
         if(['work','training','relocation'].includes(p.goal))parts.push(`${SECTOR_LABELS[sector]} alanındaki ${p.major} geçmişin için işveren, belge ve meslek koşulları karşılaştırılmalı`);
         if(p.goal==='study')parts.push(`${p.degree} geçmişinle ilgilendiğin programın kabul ve diploma eşdeğerliği şartları kontrol edilmeli`);
-        if(p.goal==='language')parts.push(`İngilizce ${p.english} seviyenden başlayarak hedef dil ve kurs uzunluğunu belirlemelisin`);
+        if(p.goal==='language')parts.push(`${p.targetLanguage?p.targetLanguage+' için kursun eğitim dilini ve süresini incele':'Öğrenmek istediğin dili seçerek kurs araştırmanı daraltabilirsin'}`);
         if(p.goal==='business')parts.push('Girişim fikrinin niteliği, sponsor/kolaylaştırıcı ve finansman koşulları belirlenmeli');
         if(p.goal==='family')return `Aile üyenin ${c.name} ülkesindeki hukuki statüsünü, aranızdaki ilişkinin hangi kategoriye girdiğini ve gerekli belgeleri kontrol et.`;
         const langs=Object.entries(p.languages).filter(([lang])=>(langInCountries[lang]||[]).includes(c.code));
@@ -1620,6 +1636,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
           if(/study/.test(name))return ['Uygun okuldan mezun olduktan sonra PGWP hakkını ayrıca değerlendir; her okul/program uygun değildir.','Kanada deneyimi ve niteliklerine göre Express Entry, eyalet adaylığı veya uygun aile yoluyla PR başvurusu araştır.'];
           if(/express entry/.test(name))return ['Express Entry bir aday havuzudur; davet ve PR onayı garanti değildir.','Davet, uygunluk ve PR başvurusu tamamlanırsa kalıcı oturum statüsünü al; ardından fiziksel bulunma günlerini hesapla.'];
         }
+        if(country.code==='US'&&route.title.startsWith('Green Card'))return ['Seçtiğin göçmenlik kategorisinin başvuru koşullarını doğrula.','Kalıcı oturum statüsünü kazandıktan sonra vatandaşlık için ikamet ve diğer koşulları ayrıca araştır.'];
         if(country.code==='US')return ['F-1 öğrenci veya H-1B çalışma statüsü, Green Card değildir. Çalışma/öğrenim iznini yasal olarak sürdür.','İşveren destekli EB, aile veya başka uygun göçmenlik kategorisiyle Green Card almak için ayrı süreç yürüt; ardından vatandaşlık süresi başlar.'];
         if(country.code==='GB'){
           if(/student|study|dil/.test(name))return ['Öğrenci/kısa süreli eğitim vizesi otomatik kalıcı yerleşme veya vatandaşlık sağlamaz.','Uygunsan sponsorlu Skilled Worker gibi yerleşmeye elverişli bir izne geç; geçiş ve önceki sürenin etkisini resmî makamdan doğrula.'];
@@ -1662,7 +1679,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
             ${hints.length?'<div class="v5-profile-advice"><b>🎯 Profiline göre kontrol</b>'+list(hints)+'</div>':''}
             ${r.note?'<div class="v5-warning">⚠ '+escapeHTML(r.note)+'</div>':''}
             ${r.work?'<div class="v5-work">◷ '+escapeHTML(r.work)+'</div>':''}
-            <div class="v5-source-row"><a href="${escapeHTML(r.url)}" target="_blank" rel="noopener noreferrer" class="route-official">Resmî kaynağı incele ↗</a><span>Gözden geçirme: 04.12.2026</span></div></div>`;
+            <div class="v5-source-row"><a href="${escapeHTML(r.url)}" target="_blank" rel="noopener noreferrer" class="route-official">Resmî kaynağı incele ↗</a><span>Kaynak: ${escapeHTML(new URL(r.url).hostname)}</span></div></div>`;
         }).join('');
         const explanation=isTravel?'Gezi önerileri ilgi alanlarına dayanır. Pasaport, vize, transit ve çalışma kısıtları ayrıca kontrol edilir.':'Bu liste kişiye vize veya çalışma hakkı tanımaz. Kaynağa giderek güncel koşulları ve kişisel durumunu doğrulamalısın.';
         const portal=p.goal==='tourism'?MFA:(c.portal||officialPortals[c.code]||EU);
@@ -1745,7 +1762,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         if(c.styles?.includes('city'))tags.add('metropolis');
         if(c.styles?.includes('adventure'))tags.add('outdoors');
         const routes=DETAILED_ROUTES[c.code]||{};
-        const languageFit=Object.entries(p.languages||{}).some(([lang,level])=>(langInCountries[lang]||[]).includes(c.code)&&levelRank(level)>=2);
+        const languageFit=(anglo.includes(c.code)&&levelRank(p.english)>=2)||Object.entries(p.languages||{}).some(([lang,level])=>(langInCountries[lang]||[]).includes(c.code)&&levelRank(level)>=2);
         const profileSignals={
           education:Boolean(routes.study?.length||routes.training?.length),
           career:(SECTOR_COUNTRIES[sectorOf(p.major||'')]||[]).includes(c.code),
@@ -1764,37 +1781,28 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         return {score:38*coverage,rows,matched,reasons:matched.slice(0,4).map(k=>priorityLabels[k]+' için katalog eşleşmesi')};
 
       }
-      function scoreProfileCountry(c,p){
-        const sector=sectorOf(p.major);
-        let score=0; const evidence=[];
-        if((EXPLORATION_COUNTRIES[c.code]||[]).includes(p.goal)){score+=12;evidence.push('İlgili resmî araştırma yolları katalogda');}
-        const chosenLocal=Object.entries(p.languages).filter(([lang,lvl])=>(langInCountries[lang]||[]).includes(c.code)&&levelRank(lvl)>=2);
-        if(chosenLocal.length){score+=22+Math.max(...chosenLocal.map(([,level])=>levelRank(level)))*2;evidence.push(`${chosenLocal[0][0]} ${chosenLocal[0][1]} bilgini kullanabilirsin`);}
-        if(anglo.includes(c.code)&&levelRank(p.english)>=3){score+=10+(levelRank(p.english)-3)*3;evidence.push(`İngilizce ${p.english} seviyen ilgili`);}
-        if(anglo.includes(c.code)&&levelRank(p.english)<3&&['work','study','language','relocation'].includes(p.goal))score-=7;
-        if(['work','training','relocation'].includes(p.goal)){
-          const inSector=(SECTOR_COUNTRIES[sector]||[]).indexOf(c.code);
-          if(inSector>=0){score+=16;evidence.push(`${SECTOR_LABELS[sector]} alanı için araştırma odağı`);}
-          if(p.goal==='work'&&experienceRank(p.experience)>=2&&['CA','IE','DE','NL','AU','GB','AT','NZ'].includes(c.code)){score+=12;evidence.push('İş deneyimini belgeleyerek nitelikli çalışma yollarını incele');}
-          if(p.goal==='training'&&experienceRank(p.experience)<=1&&['DE','AT','CH'].includes(c.code)){score+=14;evidence.push('Mesleki eğitim başlangıcını araştır');}
-          if(p.goal==='work'&&experienceRank(p.experience)===0&&['DE','AT','CH','PL','CZ'].includes(c.code))score+=7;
-        }
-        if(p.goal==='study'){
-          if(degreeRank(p.degree)<=1&&['DE','AT','PL','CZ','FR','IT'].includes(c.code)){score+=17;evidence.push('İlk yükseköğretim kabul koşullarını incele');}
-          if(degreeRank(p.degree)>=3&&['NL','IE','GB','CA','US','DE'].includes(c.code)){score+=17;evidence.push('Üst eğitim / lisansüstü programları araştır');}
-          if(sector==='tech'&&['NL','IE','DE','FI'].includes(c.code))score+=9;
-        }
+      function scoreProfileCountry(c,p,documented){
+        const parts=[];
+        const add=(label,value,max)=>parts.push({label,value,max});
+        add('Hedefine ilişkin rota kaydı',documented?10:0,10);
+        if(p.matchRegion)add('Öncelikli bölgen · '+p.matchRegion,c.region===p.matchRegion?30:0,30);
+        const known=[['İngilizce',p.english],...Object.entries(p.languages)];
+        const places=name=>name==='İngilizce'?anglo:(langInCountries[name]||[]);
         if(p.goal==='language'){
-          const langChoice=Object.entries(p.languages).find(([n])=>(langInCountries[n]||[]).includes(c.code));
-          if(langChoice){score+=26;evidence.push(`${langChoice[0]} dil ortamını araştır`);}
-          else if(anglo.includes(c.code))score+=17;
+          if(p.targetLanguage)add('Öğrenmek istediğin dil · '+p.targetLanguage,places(p.targetLanguage).includes(c.code)?40:0,40);
+        }else if(known.some(([,lvl])=>levelRank(lvl)>0)){
+          const local=known.filter(([name,lvl])=>places(name).includes(c.code)&&levelRank(lvl)>0)
+            .sort((a,b)=>levelRank(b[1])-levelRank(a[1]))[0];
+          add(local?'Bildiğin dil · '+local.join(' '):'Bildiğin diller için katalog eşleşmesi',local?levelRank(local[1])*4:0,24);
         }
-        if(p.goal==='business'&&['NL','GB','DE','AT'].includes(c.code)){score+=14;evidence.push('Girişimcilik izni hakkında resmî yol bilgisi var');}
-        if(p.goal==='family'){score+=0;evidence.push('Sponsorun ülkesi bilinmediği için sıralama temsili');}
-        if(p.priorities.includes('family')&&c.region==='Avrupa')score+=3;
-        if(p.priorities.includes('language')&&chosenLocal.length)score+=7;
-        const pref=preferenceFit(c,p);score+=pref.score;if(pref.reasons.length)evidence.push(...pref.reasons.slice(0,2));
-        return {score,reasons:evidence.length?evidence:['Bu amaç için ilgili resmî yolları araştır'],kind:'life',portal:officialPortals[c.code]||EU,readiness:readiness(c,p)};
+        const sector=sectorOf(p.major);
+        if(['work','training','study','relocation'].includes(p.goal)&&sector!=='general'){
+          add('Alan kataloğu · '+SECTOR_LABELS[sector],SECTOR_COUNTRIES[sector].includes(c.code)?16:0,16);
+        }
+        const fit=preferenceFit(c,p);
+        if(fit.rows?.length)add('Sıraladığın yaşam tercihleri',Math.round(fit.score*10)/10,38);
+        const score=Math.round(parts.reduce((total,row)=>total+row.value,0)*10)/10;
+        return {score,parts,reasons:parts.filter(row=>row.value>0).map(row=>row.label),kind:'life',portal:officialPortals[c.code]||EU,readiness:readiness(c,p)};
       }
       function strongTravelScore(c,p){
         const matches=p.travel.styles.filter(t=>c.styles.includes(t));
@@ -1835,12 +1843,19 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       $('source-query').addEventListener('input',renderSources);
       renderSources();
       function getLifeSuggestions(p){
-        return travelCountries.map(c=>{
+        const rows=travelCountries.map(c=>{
           const book=DETAILED_ROUTES[c.code]||{};
           const keys=p.goal==='relocation'?['relocation','work','study','training','family']:[p.goal];
           const documented=keys.some(key=>book[key]?.length||PATHS[c.code]?.[key]?.length);
-          return {...c,...scoreProfileCountry(c,p),documented};
-        }).sort((a,b)=>Number(b.documented)-Number(a.documented)||b.score-a.score||a.name.localeCompare(b.name,'tr'));
+          return {...c,...scoreProfileCountry(c,p,documented),documented};
+        }).sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name,'tr'));
+        let rank=1;
+        rows.forEach((c,i)=>{
+          if(i&&c.score!==rows[i-1].score)rank=i+1;
+          c.matchRank=rank;
+          c.tied=rows[i-1]?.score===c.score||rows[i+1]?.score===c.score;
+        });
+        return rows;
       }
       function travelMatchesNote(c,p){
         const part=c.reasons.length?`${c.reasons.join(' · ')} ilgi alanlarına yakın.`:'Farklı bir alternatif.';
@@ -1853,8 +1868,55 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         if(/yazılım|bilgisayar|bilişim|mühendis|teknoloji/.test(t))return 'Bölümünle ilgili meslek tanınması, işveren/okul şartları ve izin türünü araştır.';
         return 'Diploma, bölüm, meslek düzenlemeleri ve başvuru koşulları ülkeye göre farklılık gösterebilir.';
       }
+      function profileReview(c,p){
+        const strengths=[],gaps=[],actions=[];
+        const fit=preferenceFit(c,p);
+        if(fit.matched.length)strengths.push('Seçtiğin '+fit.matched.slice(0,2).map(k=>priorityLabels[k]).join(' ve ')+' için '+c.name+' kataloğunda eşleşme var.');
+        const missing=p.priorities.find(k=>!fit.matched.includes(k));
+        if(missing){gaps.push(priorityLabels[missing]+' tercihin için katalogda yeterli veri yok.');actions.push(c.name+' içinde iki şehir seç ve bu tercihi şehir düzeyinde karşılaştır.');}
+        if(p.goal==='tourism'){
+          const common=p.travel.styles.filter(k=>c.styles.includes(k));
+          if(common.length)strengths.unshift('Gezi ilgilerinle örtüşen temalar: '+common.map(k=>travelLabels[k]).join(', ')+'.');
+          if(p.travel.season!=='any'&&!c.seasons.includes(p.travel.season))gaps.unshift(seasonLabels[p.travel.season]+' dönemi katalogdaki önerilen mevsimler arasında görünmüyor.');
+          actions.unshift('Seçtiğin '+p.travel.days+' süreye göre '+c.name+' için ulaşım ve konaklama planı çıkar.');
+        }else if(p.goal==='family'||p.goal==='visit'){
+          strengths.unshift('Hedef ülkeyi '+c.name+' olarak belirledin.');
+          gaps.unshift(p.goal==='family'?'Yakınının oturum statüsü ve akrabalık belgeleri profilde sorulmadı.':'Davet ve konaklama belgelerinin durumu profilde sorulmadı.');
+          actions.unshift(c.name+' için '+(p.goal==='family'?'aile birleşimi kategorisini ve sponsor belgelerini':'ziyaret için gereken davet ve kalış belgelerini')+' ilgili kurumdan kontrol et.');
+        }else{
+          const languages=Object.entries(p.languages).filter(([lang])=>(langInCountries[lang]||[]).includes(c.code));
+          if(anglo.includes(c.code))languages.push(['İngilizce',p.english]);
+          languages.sort((a,b)=>levelRank(b[1])-levelRank(a[1]));
+          if(languages.length){
+            const [lang,level]=languages[0], skill=lang+' '+level;
+            if(levelRank(level)>=3)strengths.unshift(skill+' beyanın, '+c.name+' için programları ve ilanları araştırırken işine yarayabilir.');
+            else gaps.unshift(skill+' seviyesindesin. Eğitim veya iş görüşmesinde istenen seviyeye hazırlık gerekebilir.');
+            actions.unshift('İlgilendiğin bir program veya ilan seç. İstenen '+lang+' düzeyini ve kabul edilen sınavı kendi seviyenle karşılaştır.');
+          }
+          if(['work','training','relocation'].includes(p.goal)&&(SECTOR_COUNTRIES[sectorOf(p.major)]||[]).includes(c.code)){
+            strengths.push(p.major+' geçmişin, '+c.name+' için katalogda öne çıkan alanlardan biriyle örtüşüyor.');
+          }
+          if(p.goal==='work'&&experienceRank(p.experience)===0){
+            gaps.unshift('Henüz iş deneyimi belirtmedin. Deneyim isteyen ilanlar seçeneklerini daraltabilir.');
+            actions.unshift('Alanından iki başlangıç seviyesi ilan seç. CV’ne ilgili proje, ders veya staj örneğini ekle.');
+          }
+          if(c.documented===false)gaps.unshift('Bu hedef için '+c.name+' rotasının ayrıntıları katalogda eksik.');
+          if(!actions.length)actions.push(c.name+' için '+(p.goal==='study'||p.goal==='language'?'bir okul seçip kabul ve finansman belgelerini listele.':'bir başvuru rotası seçip gereken belgelerle elindeki belgeleri karşılaştır.'));
+        }
+        if(!strengths.length)strengths.push('Verdiğin bilgilerle '+c.name+' için belirgin bir güçlü eşleşme saptanamadı.');
+        if(!gaps.length)gaps.push('Profilinde belirgin bir uyumsuzluk görülmedi. Bütçe ve belgelerin yeterliliği ayrıca kontrol edilmeli.');
+        const section=(title,lines)=>`<div><b>${title}</b><ul>${lines.slice(0,2).map(t=>'<li>'+escapeHTML(t)+'</li>').join('')}</ul></div>`;
+        return '<div class="profile-review">'+section('Güçlü yönlerin',strengths)+section('Zayıf yönler ve belirsizlikler',gaps)+section('Geliştirebileceğin adımlar',actions)+'</div>';
+      }
+
       function fitDetails(c,p){
         const fit=preferenceFit(c,p);
+        if(c.parts){
+          const possible=c.parts.reduce((n,row)=>n+row.max,0);
+          const rows=c.parts.map(row=>`<div class="match-line"><span>${escapeHTML(row.label)}</span><b>${row.value} / ${row.max}</b></div>`).join('');
+          const matched=fit.matched.map(k=>priorityLabels[k]).join(', ');
+          return `<details class="fitdetail"><summary>${c.matchRank}. sıra · ${c.score} / ${possible} araştırma puanı${c.tied?' · eşit puan':''}</summary>${rows}<p>${matched?'Eşleşen tercihler: '+escapeHTML(matched)+'. ':''}Katalogda karşılık bulunmayan özellikler puan getirmez. Puan, bu profil için araştırma önceliğini gösterir.</p></details>`;
+        }
         if(!fit.rows?.length)return '';
         return `<details class="fitdetail"><summary>Önceliklerim sıralamayı nasıl etkiledi?</summary><p>Ülke kataloğunda karşılığı bulunan tercihlerin katkısı: ${fit.score.toFixed(1)} / 38. Eğitim ve oturumda rehber kapsamı, dil ve kariyerde profil sinyalleri kullanılır. Maliyet, sağlık ve güvenlik gibi ölçülmemiş tercihler şehir karşılaştırmasında puanlanabilir.</p>${fit.rows.map(g=>`<div>${g.title} · %${Math.round(100*g.weight)} ağırlık · ${g.hits}/${g.total} katalog eşleşmesi</div>`).join('')}</details>`;
       }
@@ -1945,10 +2007,10 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         const p=reportState.profile;
         $('country-grid').innerHTML=filtered.slice(0,reportState.shown).map((c,i)=>{
           const isTravel=c.kind==='travel';
-          const overallRank=reportState.list.indexOf(c)+1;
+          const overallRank=c.matchRank??(reportState.list.indexOf(c)+1);
           const ranked=!['visit','family'].includes(p.goal);
-          const featured=ranked&&overallRank<=3&&c.documented!==false;
-          const ribbon=featured?`<div class="route-ribbon"><b>${overallRank===1?'İlk araştırma önerin':overallRank+'. araştırma önerin'}</b><span>Profil sırası · ${overallRank}</span></div>`:'';
+          const featured=ranked&&overallRank<=3&&(isTravel||c.parts?.some(row=>row.value>0&&row.label!=='Hedefine ilişkin rota kaydı'));
+          const ribbon=featured?`<div class="route-ribbon"><b>${c.tied?'Eşit puan · '+overallRank+'. sıra':overallRank===1?'İlk araştırma önerin':overallRank+'. araştırma önerin'}</b><span>Profil sırası · ${overallRank}</span></div>`:'';
           const topic=isTravel?'TATİL / KEŞİF':goalLabels[p.goal].toLocaleUpperCase('tr');
           const routes=routeCatalog(c,p);
           const first=routes[0];
@@ -1957,7 +2019,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
           const preview=isTravel?escapeHTML(c.description):`${escapeHTML(first.title)}${routes.length>1?' + '+(routes.length-1)+' diğer yol':''}`;
           const regionNote=REGION_VARIATIONS[c.code];
           const lifestyleInfo=regionNote?`<div class="destination-lifestyle-note">🌦️ ${escapeHTML(regionNote)}</div>`:'';
-          return `<article class="country destination-card ${featured?'featured-route rank-'+overallRank:''}" style="animation-delay:${Math.min(i,11)*36}ms">${ribbon}<div class="destination-topline"><span>${topic}</span><span>${escapeHTML(c.region)}</span></div><div class="destination-main"><span class="destination-flag" aria-hidden="true">${flagImage(c.code)}</span><div><h5>${escapeHTML(c.name)}</h5><div class="destination-cities">${escapeHTML(c.cities)}</div></div><span class="destination-index" aria-label="${ranked?'Profil sırası '+overallRank:'Hedef ülke'}">${ranked?String(overallRank).padStart(2,'0'):''}</span></div><div><span class="route-readiness ${readiness.className}">✦ ${escapeHTML(readiness.label)}</span></div><div class="pathway-preview">${preview}</div><div class="match-explain"><span>✦</span>${escapeHTML(isTravel?personalized:(c.reasons.slice(0,2).join(' · ')+'.'))}</div>${lifestyleInfo}${fitDetails(c,p)}${routeDetailHTML(c,p)}<a class="source-action" href="${escapeHTML(officialPortals[c.code])}" target="_blank" rel="noopener noreferrer">${escapeHTML(c.name)} · Resmî kaynağı aç ↗</a></article>`;
+          return `<article class="country destination-card ${featured?'featured-route rank-'+overallRank:''}" style="animation-delay:${Math.min(i,11)*36}ms">${ribbon}<div class="destination-topline"><span>${topic}</span><span>${escapeHTML(c.region)}</span></div><div class="destination-main"><span class="destination-flag" aria-hidden="true">${flagImage(c.code)}</span><div><h5>${escapeHTML(c.name)}</h5><div class="destination-cities">${escapeHTML(c.cities)}</div></div><span class="destination-index" aria-label="${ranked?'Profil sırası '+overallRank:'Hedef ülke'}">${ranked?String(overallRank).padStart(2,'0'):''}</span></div><div><span class="route-readiness ${readiness.className}">✦ ${escapeHTML(readiness.label)}</span></div><div class="pathway-preview">${preview}</div><div class="match-explain"><span>✦</span>${escapeHTML(isTravel?personalized:(c.reasons.length?c.reasons.slice(0,2).join(' · ')+'.':'Bu profil için katalogda eşleşme bulunamadı.'))}</div>${profileReview(c,p)}${lifestyleInfo}${fitDetails(c,p)}${routeDetailHTML(c,p)}<a class="source-action" href="${escapeHTML(officialPortals[c.code])}" target="_blank" rel="noopener noreferrer">${escapeHTML(c.name)} · Resmî kaynağı aç ↗</a></article>`;
         }).join('');
       }
       function initTravelControls(){
@@ -1971,7 +2033,9 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         renderPills('travel-region','region',regions.map(x=>[x,x]));
       }
       function setTravelState(p){travelState={...travelState,...p,styles:[...(p?.styles||['sea','nature'])]};$('travel-moods').querySelectorAll('input').forEach(i=>i.checked=travelState.styles.includes(i.value));for(const [key,id] of [['season','travel-season'],['days','travel-days'],['party','travel-party'],['region','travel-region']]){$(id).querySelectorAll('input').forEach(i=>i.checked=i.value===travelState[key]);}}
-      function updateTravelPanel(){const g=document.querySelector('input[name="goal"]:checked')?.value;$('citizen-control').hidden=['tourism','visit'].includes(g);$('travel-panel').hidden=g!=='tourism';$('visit-panel').hidden=!['visit','family'].includes(g);$('visit-heading').textContent=g==='family'?'Birleşmek istediğin aile üyen hangi ülkede?':'Hangi ülkede bulunan yakınını ziyaret edeceksin?';$('visit-note').textContent=g==='family'?'Aile birleşimi için hedef ülke ve sponsorun hukuki durumu ayrıca kontrol edilmelidir.':'Kısa süreli ziyaret için hedef ülke bilgisi gerekir.';}
+      function updateTravelPanel(){const g=document.querySelector('input[name="goal"]:checked')?.value;$('match-questions').hidden=['tourism','visit','family'].includes(g);$('target-wrap').hidden=g!=='language';$('citizen-control').hidden=['tourism','visit'].includes(g);$('travel-panel').hidden=g!=='tourism';$('visit-panel').hidden=!['visit','family'].includes(g);$('visit-heading').textContent=g==='family'?'Birleşmek istediğin aile üyen hangi ülkede?':'Hangi ülkede bulunan yakınını ziyaret edeceksin?';$('visit-note').textContent=g==='family'?'Aile birleşimi için hedef ülke ve sponsorun hukuki durumu ayrıca kontrol edilmelidir.':'Kısa süreli ziyaret için hedef ülke bilgisi gerekir.';}
+      for(const region of [...new Set(travelCountries.map(c=>c.region))].sort((a,b)=>a.localeCompare(b,'tr')))$('match-region').add(new Option(region,region));
+      for(const name of ['İngilizce',...Object.keys(langInCountries)])$('target-language').add(new Option(name,name));
       const visitSelect=$('visit-country');
       visitSelect.innerHTML='<option value="">Ziyaret etmek istediğin ülkeyi seç</option>'+travelCountries.slice().sort((a,b)=>a.name.localeCompare(b.name,'tr')).map(c=>`<option value="${c.code}">${c.flag} ${escapeHTML(c.name)}</option>`).join('');
       initTravelControls();
@@ -1990,7 +2054,12 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         const box=$(containerId),hidden=$(hiddenId);
         box.innerHTML=values.map(([ico,val])=>`<label class="select-chip"><input type="radio" name="${name}" value="${escapeHTML(val)}" ${val===hidden.value?'checked':''}/><span class="select-face"><i>${ico}</i>${escapeHTML(val)}</span></label>`).join('');
         box.addEventListener('change',e=>{if(e.target.name===name)hidden.value=e.target.value;});
-        return value=>{hidden.value=value;const input=Array.from(box.querySelectorAll('input')).find(x=>x.value===value);if(input)input.checked=true;};
+        return value=>{
+          const inputs=Array.from(box.querySelectorAll('input'));
+          const choice=inputs.find(input=>input.value===value&&!input.disabled);
+          inputs.forEach(input=>{input.checked=input===choice;});
+          hidden.value=choice?.value||'';
+        };
       }
       function buildLevelSelector(id,hiddenId,groupName,defaultValue){
         const box=$(id);const hidden=hiddenId?$(hiddenId):null;
@@ -2041,9 +2110,33 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       }
       const currentYear=new Date().getFullYear();
       const years=['',...Array.from({length:75},(_,i)=>String(currentYear-16-i))];
-      const yearPicker=makePicker('year-picker',v=>{$('birth-year').value=v;});
-      function setYear(v){$('birth-year').value=v;yearPicker.reset(years,v,'Yıl seç');}
-      setYear('');
+      // Typical education pathway for this questionnaire, using age reached in the calendar year.
+      const minimumAges={
+        degree:{'Lise öğrencisi':16,'Lise mezunu':17,'Önlisans öğrencisi':17,'Önlisans':19,
+          'Lisans öğrencisi':17,'Lisans':21,'Yüksek lisans':21,'Doktora':22},
+        experience:{'Henüz yok':16,'Staj / part-time':16,'1 yıldan az':16,'1–3 yıl':17,'3–5 yıl':19,'5 yıl ve üzeri':21}
+      };
+      function validChoice(field,value,age){
+        return Number.isInteger(age)&&age>=16&&age<=90&&Object.hasOwn(minimumAges[field],value)&&age>=minimumAges[field][value];
+      }
+      function onYearChanged(value){
+        $('birth-year').value=value;
+        const age=value?currentYear-Number(value):NaN;
+        for(const field of ['degree','experience']){
+          const radios=$(field+'-choices').querySelectorAll('input');
+          for(const radio of radios){
+            radio.disabled=!validChoice(field,radio.value,age);
+            radio.closest('label').hidden=radio.disabled;
+          }
+          if($(field).value&&!validChoice(field,$(field).value,age)){
+            if(field==='degree'){
+              setDegree('');$('custom-major').value='';showMajorSelection('');syncMajorWithDegree();
+            }else setExperience('');
+          }
+        }
+      }
+      const yearPicker=makePicker('year-picker',onYearChanged);
+      function setYear(v){onYearChanged(v);yearPicker.reset(years,v,'Yıl seç');}
       $('year-hint').textContent='Yılları kaydır veya bir yıla dokun. Ortadaki bant seçimini gösterir.';
       function showMajorSelection(value){
         $('major').value=value;
@@ -2073,6 +2166,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       $('major-search').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('major-picker').focus();}});
       $('write-major').onclick=()=>{showMajorSelection(OTHER_MAJOR);renderMajorList();$('custom-major').focus();};
       $('custom-major').oninput=()=>showMajorSelection(OTHER_MAJOR);
+      setYear('');
       syncMajorWithDegree();
       $('degree-choices').addEventListener('change',e=>{if(e.target.name==='degreeChoice')syncMajorWithDegree();});
       function renderLanguages(){
@@ -2138,7 +2232,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       }
       $('priority-reset').addEventListener('click',()=>{setPriorities([]);$('priority-conflict-notice').textContent='Tercihler temizlendi; tüm ülke seçeneklerini keşfedebilirsin.';});
       updatePriorityCount();
-      function readProfile(){let major=$('major').value;if(major==='Diğer / Kendim yazacağım')major=$('custom-major').value.trim()||'Diğer bölüm';return {birthYear:Number($('birth-year').value),age:currentYear-Number($('birth-year').value),degree:$('degree').value,major,experience:$('experience').value,goal:document.querySelector('input[name="goal"]:checked')?.value||'study',timeline:$('timeline').value,english:$('english').value,languages:Object.fromEntries(languageState.entries()),priorities:[...selectedPriorities],travel:{...travelState,styles:[...travelState.styles]},visitCountry:$('visit-country').value};}
+      function readProfile(){let major=$('major').value;if(major==='Diğer / Kendim yazacağım')major=$('custom-major').value.trim()||'Diğer bölüm';return {matchRegion:$('match-region').value,targetLanguage:$('target-language').value,birthYear:Number($('birth-year').value),age:currentYear-Number($('birth-year').value),degree:$('degree').value,major,experience:$('experience').value,goal:document.querySelector('input[name="goal"]:checked')?.value||'study',timeline:$('timeline').value,english:$('english').value,languages:Object.fromEntries(languageState.entries()),priorities:[...selectedPriorities],travel:{...travelState,styles:[...travelState.styles]},visitCountry:$('visit-country').value};}
       function languageHint(c,p){
         if(['tourism','visit'].includes(p.goal))return 'Ziyaret amacı çalışma hakkı sağlamaz. Vatandaşlık, giriş belgesi ve konaklama koşullarını resmî sayfadan doğrula.';
         if(p.goal==='family')return 'Aile birleşiminde ilişki, sponsorun statüsü ve dil gibi şartlar ayrı ayrı değerlendirilir.';
@@ -2154,6 +2248,11 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       }
       function showResults(){
         const p=readProfile();if(!(p.age>=16&&p.age<=90)){gotoWizard('age');$('year-picker').focus();toast('Doğum yılını seç.');return;}
+        if(!['tourism','visit'].includes(p.goal)){
+          for(const field of ['degree','experience']){
+            if(!validChoice(field,p[field],p.age)){gotoWizard(field);toast(field==='degree'?'Doğum yılına uygun eğitim durumunu seç.':'Doğum yılına uygun deneyim süreni seç.');return;}
+          }
+        }
         if(p.goal!=='tourism'&&p.goal!=='visit'&&$('major').value===OTHER_MAJOR){
           const typed=$('custom-major').value.trim();
           if(!typed){gotoWizard('major');$('custom-major').focus();toast('Lütfen diploma / bölümünün adını yaz.');return;}
@@ -2170,7 +2269,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         if(isTravel&&!p.travel.styles.length){gotoWizard('travel-mood');toast('Tatilin için en az bir ilgi alanı seç.');return;}
         if(['visit','family'].includes(p.goal)&&!p.visitCountry){gotoWizard('visit');$('visit-country').focus();toast('Aile üyenin veya ziyaret edeceğin kişinin bulunduğu ülkeyi seç.');return;}
         const chosenLangs=Object.entries(p.languages).map(([name,level])=>`${name} ${level}`);
-        const pills=isTravel?[`${p.birthYear} doğumlu`,`${p.travel.days}`,seasonLabels[p.travel.season],partyLabels[p.travel.party],...p.travel.styles.map(x=>travelLabels[x]),...p.priorities.map(x=>priorityLabels[x])]:[`${p.birthYear} doğumlu`,p.degree,p.major,p.experience,goalLabels[p.goal],`Hazırlık: ${p.timeline}`,`İngilizce ${p.english}`,...chosenLangs,...p.priorities.map(x=>priorityLabels[x]),...(['visit','family'].includes(p.goal)&&p.visitCountry?[travelCountries.find(c=>c.code===p.visitCountry)?.name||p.visitCountry]:[])];
+        const pills=isTravel?[`${p.birthYear} doğumlu`,`${p.travel.days}`,seasonLabels[p.travel.season],partyLabels[p.travel.party],...p.travel.styles.map(x=>travelLabels[x]),...p.priorities.map(x=>priorityLabels[x])]:[`${p.birthYear} doğumlu`,p.degree,p.major,p.experience,goalLabels[p.goal],`Hazırlık: ${p.timeline}`,`İngilizce ${p.english}`,...chosenLangs,...(!['family','visit'].includes(p.goal)&&p.matchRegion?['Öncelikli bölge · '+p.matchRegion]:[]),...(p.goal==='language'&&p.targetLanguage?['Hedef dil · '+p.targetLanguage]:[]),...p.priorities.map(x=>priorityLabels[x]),...(['visit','family'].includes(p.goal)&&p.visitCountry?[travelCountries.find(c=>c.code===p.visitCountry)?.name||p.visitCountry]:[])];
         $('profile-pills').innerHTML=pills.map(v=>`<span>${escapeHTML(v)}</span>`).join('');
         $('results-heading').textContent=isTravel?'Hayalindeki tatile biraz daha yaklaştın.':p.goal==='visit'?'Ziyaret planına resmî bilgilerle başla.':'Yurt dışı planın için bir başlangıç noktası.';
         $('results-subtitle').textContent=isTravel?'Nasıl bir tatil istediğini dinledik. Şimdi senin seyahat tarzına yakın destinasyonları keşfet.':'Eğitim, deneyim, dil ve hedefine göre ön araştırma yapabileceğin ülkeleri listeledik. Kesin uygunluk hesabı yapmadık.';
@@ -2208,12 +2307,13 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         else if(p.goal==='business')actions=['İş fikrini, yenilikçi yönünü ve hedef müşteri grubunu bir sayfada açıkla.','İlgili ülkenin girişimci oturum yolu için mevcut koşulları ve sponsor/kolaylaştırıcı gerekliliklerini kontrol et.','Ticari faaliyet ile turistik seyahati karıştırma.'];
         else actions=['İlk ülkelerdeki çalışma, eğitim ve aile temelli izinleri ayrı karşılaştır.','Uzun süreli oturum için gereken yasal dayanağı ve süre şartlarını araştır.','Dil, meslek tanınması, kabul, iş teklifi ve finansman belgelerini doğrula.'];
         const leadCountries=reportState.list.slice(0,3);
+        const leaders=reportState.list.filter(c=>c.matchRank===1);
         const summaryItems=[
           {label:'Seçtiğin hedef',value:goalLabels[p.goal]},
           {label:'Araştırma önceliği',value:isTravel?p.travel.styles.map(t=>travelLabels[t]).slice(0,2).join(' · '):p.goal==='family'?'Aile üyesinin ülkesi':p.major},
-          {label:'İlk keşif',value:leadCountries.slice(0,2).map(c=>c.name).join(' · ')||'Ülke seçilmedi',isCountries:true}
+          {label:leaders.length>1?'Birinciliği paylaşan ülkeler':'İlk keşif',value:leaders.length>1?leaders.length+' ülke aynı puanda':leadCountries.slice(0,2).map(c=>c.name).join(' · ')||'Ülke seçilmedi',isCountries:leaders.length<2}
         ];
-        $('v4-summary').innerHTML='<div class="v4-summary-title">✦ Profilinden üretilen özet</div><div class="v4-summary-grid">'+summaryItems.map(x=>`<div class="v4-mini"><strong>${x.isCountries?leadCountries.slice(0,2).map(c=>`<span class="mini-country-flag">${flagImage(c.code,'small')} ${escapeHTML(c.name)}</span>`).join(''):escapeHTML(x.value)}</strong><span>${escapeHTML(x.label)}</span></div>`).join('')+'</div><div class="v4-why">'+(isTravel?'Tatil sıralamasında gezi ilgi alanların, mevsim, süre, seyahat grubun ve yaşam tarzı önceliklerin kullanıldı. Eğitim ve iş deneyimin burada eşleşmeyi etkilemez.':'Sıralama eğitim alanı, deneyim, dil seviyesi, hedef ve seçtiğin yaşam tarzı önceliklerine göre değişir. Hiçbir sıralama oturum/vize uygunluğu yüzdesi değildir.')+'</div>';
+        $('v4-summary').innerHTML='<div class="v4-summary-title">✦ Profilinden üretilen özet</div><div class="v4-summary-grid">'+summaryItems.map(x=>`<div class="v4-mini"><strong>${x.isCountries?leadCountries.slice(0,2).map(c=>`<span class="mini-country-flag">${flagImage(c.code,'small')} ${escapeHTML(c.name)}</span>`).join(''):escapeHTML(x.value)}</strong><span>${escapeHTML(x.label)}</span></div>`).join('')+'</div><div class="v4-why">'+(isTravel?'Tatil sıralamasında gezi ilgi alanların, mevsim, süre, seyahat grubun ve yaşam tarzı önceliklerin kullanıldı. Eğitim ve iş deneyimin burada eşleşmeyi etkilemez.':'Ülke kartında her seçimin puanını görebilirsin. Eşit puan alanlar aynı sırayı paylaşır ve kendi aralarında alfabetik görünür. Eğitim düzeyin ve deneyimin hazırlık önerilerinde kullanılır.')+'</div>';
         $('next-actions').innerHTML=actions.map(x=>`<li>${escapeHTML(x)}</li>`).join('');
         $('profile-form').classList.add('hidden');$('progress-track').classList.add('hidden');$('results').classList.add('show');$('results').scrollIntoView({behavior:'smooth',block:'start'});
       }
@@ -2229,7 +2329,7 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
         training:{age:21,degree:'Önlisans',major:'Bilgisayar Programcılığı',experience:'Staj / part-time',goal:'training',timeline:'1–2 yıl',english:'A2',languages:{Almanca:'A2'},priorities:['career','language','settlement']},
         holiday:{age:23,degree:'Önlisans',major:'Turizm ve Otel İşletmeciliği',experience:'Henüz yok',goal:'tourism',timeline:'0–3 ay',english:'A2',languages:{},priorities:['mild','social','safety'],travel:{styles:['sea','food','night'],season:'summer',days:'6–9 gün',party:'friends',region:'Tümü'}}
       };
-      function applyPreset(p){rankOrder=priorityGroups.map(g=>g.key);$('equal-rank').checked=false;$('citizen-weight').value='0';setYear(String(currentYear-p.age));setDegree(p.degree);syncMajorWithDegree();showMajorSelection(p.major);renderMajorList();setExperience(p.experience);const goal=document.querySelector(`input[name="goal"][value="${p.goal}"]`);if(goal)goal.checked=true;setTimeline(p.timeline);setEnglish(p.english);setLanguages(p.languages);setPriorities(p.priorities);if(p.travel)setTravelState(p.travel);updateTravelPanel();showResults();}
+      function applyPreset(p){$('match-region').value=p.matchRegion||'';$('target-language').value=p.targetLanguage||'';rankOrder=priorityGroups.map(g=>g.key);$('equal-rank').checked=false;$('citizen-weight').value='0';setYear(String(currentYear-p.age));setDegree(p.degree);syncMajorWithDegree();showMajorSelection(p.major);renderMajorList();setExperience(p.experience);const goal=document.querySelector(`input[name="goal"][value="${p.goal}"]`);if(goal)goal.checked=true;setTimeline(p.timeline);setEnglish(p.english);setLanguages(p.languages);setPriorities(p.priorities);if(p.travel)setTravelState(p.travel);updateTravelPanel();showResults();}
       document.querySelectorAll('[data-preset]').forEach(button=>button.addEventListener('click',()=>{applyPreset(presets[button.dataset.preset]);toast('Örnek profil üzerinden rapor oluşturuldu.');}));
 
       // Move existing fully-wired controls into 1-question screens; events and selections survive DOM moves.
@@ -2289,6 +2389,9 @@ SC|Seyşeller|Mahé · Praslin · La Digue|Afrika|sea,nature,wellness,photo|spri
       $('next-btn').addEventListener('click',e=>{e.stopImmediatePropagation();
         const step=visibleWizard()[currentStep].dataset.key;
         if(step==='age'&&!$('birth-year').value){toast('Devam etmek için doğum yılını seç.');$('year-picker').focus();return;}
+        if((step==='degree'||step==='experience')&&!validChoice(step,$(step).value,currentYear-Number($('birth-year').value))){
+          toast(step==='degree'?'Eğitim durumunu seç.':'Deneyim süreni seç.');return;
+        }
         if(step==='major'&&(!$('major').value||($('major').value===OTHER_MAJOR&&!$('custom-major').value.trim()))){toast('Bir bölüm seç veya bölümünün adını yaz.');$($('major').value===OTHER_MAJOR?'custom-major':'major-search').focus();return;}
         setStep(currentStep+1);document.querySelector('.wizard-screen.active')?.scrollIntoView({behavior:'instant',block:'start'});},true);
       $('back-btn').addEventListener('click',e=>{e.stopImmediatePropagation();setStep(currentStep-1);document.querySelector('.wizard-screen.active')?.scrollIntoView({behavior:'instant',block:'start'});},true);
